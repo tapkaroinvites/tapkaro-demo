@@ -1,0 +1,9 @@
+Cormorant Garamond
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+Licensed under the SIL Open Font License, Version 1.1. See OFL-Cormorant.txt.
+
+Tiro Devanagari Hindi
+Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
+Licensed under the SIL Open Font License, Version 1.1. See OFL-Tiro.txt.
+
+The files in this folder are subset webfonts used by the invitation.

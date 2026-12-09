@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#3a0c16" />
+
+  <!--
+    OG-PREVIEW
+    WhatsApp and Instagram read these tags. They do not read CONFIG.
+    When you change the couple, make the title and description match
+    CONFIG.preview below, and replace og.jpg if their names are on the picture.
+  -->
+  <title>Aarohi &amp; Vihaan are getting married 💍</title>
+  <meta name="description" content="You are invited to the wedding of Aarohi &amp; Vihaan in Pune on 14 February 2027. Haldi, Mehendi, Sangeet, pheras and reception." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Tapkaro Invites" />
+  <meta property="og:title" content="Aarohi &amp; Vihaan are getting married 💍" />
+  <meta property="og:description" content="You are invited to the wedding of Aarohi &amp; Vihaan in Pune on 14 February 2027. Haldi, Mehendi, Sangeet, pheras and reception." />
+  <meta property="og:image" content="og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Aarohi and Vihaan are getting married in Pune on 14 February 2027" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aarohi &amp; Vihaan are getting married 💍" />
+  <meta name="twitter:description" content="You are invited to the wedding of Aarohi &amp; Vihaan in Pune on 14 February 2027. Haldi, Mehendi, Sangeet, pheras and reception." />
+  <meta name="twitter:image" content="og.jpg" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="cormorant-italic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="tiro-devanagari.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="cormorant-500.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+  /* ============================================================
+     TAPKARO INVITES — edit this CONFIG for each new couple.
+     Change the words inside the quotes. Keep the names on the
+     left (theme, bride, events…) and keep the commas.
+     A comma after the last item in a list is fine.
+     Do not type a " quote inside a value. Apostrophes are fine.
+     Guide: README.md
+     ============================================================ */
+  const CONFIG = {
+    // "maroon" is crimson and gold. "pastel" is blush, sage and champagne.
+    theme: "maroon",
+
+    // true shows a music button. Nothing plays until a guest taps it.
+    // The tune is original and synthesised in the browser. No audio file.
+    music: true,
+
+    couple: {
+      bride: "Aarohi",
+      groom: "Vihaan",
+      brideFull: "Aarohi Deshmukh",
+      groomFull: "Vihaan Kulkarni",
+      brideParents: "Smt. Sunita & Shri Rajesh Deshmukh",
+      groomParents: "Smt. Meera & Shri Anil Kulkarni",
+      // Optional portrait. Leave "" for the lotus. Use a photo you own.
+      photo: "",
+    },
+
+    blessing: "॥ श्री गणेशाय नमः ॥",
+    hostedBy: "Together with their families",
+    inviteLine: "joyfully invite you to the wedding of their children",
+    city: "Pune",
+
+    // dateTime is the countdown, in India time. Do not remove +05:30.
+    // The other lines are the words guests read after they pull the tassel.
+    wedding: {
+      dateTime: "2027-02-14T11:24:00+05:30",
+      weekday: "Sunday",
+      day: "14",
+      month: "February",
+      year: "2027",
+      timeLine: "Muhurat 11:24 AM",
+    },
+
+    /*
+      One block per celebration. Copy a whole { ... } block to add another.
+      icon must be: haldi, mehendi, sangeet, pheras, reception, or diya.
+      mapsUrl: in Google Maps, search the venue, tap Share, paste the link.
+      colours are optional dots. Each one is # and six characters, like #e2b007.
+    */
+    events: [
+      {
+        icon: "haldi",
+        name: "Haldi",
+        nameHi: "हल्दी",
+        detail: "",
+        date: "Friday, 12 February 2027",
+        time: "10:00 AM",
+        venue: "Deshmukh House",
+        address: "Prabhat Road, Deccan Gymkhana, Pune",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prabhat+Road+Deccan+Gymkhana+Pune",
+        dressCode: "Yellow, mustard and marigold",
+        colours: ["#e2b007", "#f6d365", "#fff1c9"],
+        note: "A morning of turmeric, marigolds and blessings",
+      },
+      {
+        icon: "mehendi",
+        name: "Mehendi",
+        nameHi: "मेहंदी",
+        detail: "",
+        date: "Friday, 12 February 2027",
+        time: "4:30 PM",
+        venue: "The Corinthians Resort & Club",
+        address: "Nyati County, Mohammedwadi, Pune",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The+Corinthians+Resort+and+Club+Pune",
+        dressCode: "Green, yellow and mirror-work",
+        colours: ["#1f7a4d", "#d4c15a", "#f4e7b0"],
+        note: "Mehendi on the lawn, with music and mishri",
+      },
+      {
+        icon: "sangeet",
+        name: "Sangeet",
+        nameHi: "संगीत",
+        detail: "",
+        date: "Saturday, 13 February 2027",
+        time: "7:00 PM",
+        venue: "JW Marriott Hotel Pune",
+        address: "Senapati Bapat Road, Pune",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=JW+Marriott+Hotel+Pune",
+        dressCode: "Jewel tones, sequins and gold",
+        colours: ["#0e6b4f", "#c43b6e", "#d4af37"],
+        note: "An evening of dance, dhol and dinner",
+      },
+      {
+        icon: "pheras",
+        name: "Wedding",
+        nameHi: "फेरे",
+        detail: "Pheras",
+        date: "Sunday, 14 February 2027",
+        time: "Muhurat 11:24 AM",
+        venue: "Fort Jadhavgadh",
+        address: "Hadapsar Saswad Road, Pune",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fort+JadhavGADH+Saswad+Pune",
+        dressCode: "Silks in red, maroon and gold",
+        colours: ["#7a1830", "#c9a227", "#f3e6c8"],
+        note: "The sacred fire, inside the fort",
+      },
+      {
+        icon: "reception",
+        name: "Reception",
+        nameHi: "रिसेप्शन",
+        detail: "",
+        date: "Sunday, 14 February 2027",
+        time: "7:30 PM",
+        venue: "The Westin Pune Koregaon Park",
+        address: "Koregaon Park Annexe, Mundhwa Road, Pune",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The+Westin+Pune+Koregaon+Park",
+        dressCode: "Formal festive wear, ivory and champagne",
+        colours: ["#1c1c1c", "#f4efe6", "#c4a574"],
+        note: "Dinner, dancing and a toast to the couple",
+      },
+    ],
+
+    rsvp: {
+      // Country code first, digits only, no + sign. This sample number is fake.
+      number: "919999999999",
+      message: "Namaste! I would like to RSVP for the wedding of Aarohi & Vihaan on 14 February 2027 in Pune. My name is ",
+      button: "RSVP on WhatsApp",
+      heading: "Will you join us?",
+      note: "This opens WhatsApp with a ready message. Nothing is saved on this page.",
+    },
+
+    studio: {
+      line: "Made with love by Tapkaro Invites ✨ Get yours:",
+      handle: "instagram.com/tapkaro.invites",
+      url: "https://www.instagram.com/tapkaro.invites/",
+    },
+
+    // Keep these the same as the OG-PREVIEW tags at the top of this file.
+    preview: {
+      title: "Aarohi & Vihaan are getting married 💍",
+      description: "You are invited to the wedding of Aarohi & Vihaan in Pune on 14 February 2027. Haldi, Mehendi, Sangeet, pheras and reception.",
+    },
+  };
+  </script>
+  <script>
+    (function () {
+      var theme = "maroon";
+      try {
+        if (CONFIG && CONFIG.theme === "pastel") theme = "pastel";
+        if (CONFIG && CONFIG.preview && CONFIG.preview.title) document.title = CONFIG.preview.title;
+      } catch (err) { /* CONFIG is shown by app.js if it failed to load. */ }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "pastel" ? "#f3d5d0" : "#3a0c16");
+    })();
+  </script>
+  <style>
+    html { background: #3a0c16; }
+    html[data-theme="pastel"] { background: #f6e4de; }
+    body { margin: 0; }
+    #invite { opacity: 0; }
+  </style>
+</head>
+<body>
+  <div class="scene-cover" id="scene">
+    <div class="book-rig" id="book"></div>
+  </div>
+  <main id="invite" inert aria-hidden="true"></main>
+  <div id="petals" aria-hidden="true"></div>
+  <p id="live" class="sr-only" aria-live="polite"></p>
+  <noscript>
+    <p class="boot-error">This invitation needs JavaScript to open.</p>
+  </noscript>
+  <script src="app.js"></script>
+</body>
+</html>
